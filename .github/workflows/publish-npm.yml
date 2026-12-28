@@ -2,10 +2,8 @@ name: Publish Node.js Package to GitHub Packages 🇺🇸 / Publicar Pacote Node
 
 on:
   push:
-    branches:
-      - main
-    paths-ignore:
-      - '**.md'
+    tags:
+      - 'v*'
   workflow_dispatch:
 
 jobs:
